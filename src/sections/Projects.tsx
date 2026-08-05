@@ -8,7 +8,7 @@ const projects = [
     title: '运动检测开发板',
     role: '前端显示',
     date: '2024年5月 - 2024年6月',
-    image: '/project-motion.jpg',
+    image: './project-motion.jpg',
     description: [
       '深度参与使用启航开发板设计运动检测系统的全过程',
       '通过精准的传感器数据采集与算法优化，成功实现对复杂运动场景的高精度检测',
@@ -20,7 +20,7 @@ const projects = [
     title: '购物网站页面',
     role: '独立开发',
     date: '2024年6月 - 2024年8月',
-    image: '/project-shop.jpg',
+    image: './project-shop.jpg',
     description: [
       '负责购物网站首页页面的开发工作',
       '从需求分析、架构设计到代码实现，精心打造具有美感的主页界面',
