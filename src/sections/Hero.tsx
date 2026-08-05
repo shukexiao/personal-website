@@ -32,7 +32,7 @@ export function Hero() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.4, duration: 0.4 }}
               >
-                应届生
+                hello
               </motion.div>
             </div>
           </motion.div>

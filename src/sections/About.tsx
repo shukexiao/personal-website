@@ -26,7 +26,7 @@ export function About() {
           <ScrollReveal delay={0.1}>
             <div className="space-y-6">
               <p className="text-lg text-gray-600 leading-relaxed">
-                我是一名来自<span className="font-semibold text-gray-900">南通理工学院</span>的计算机科学与技术专业应届生，专业排名前10%。热爱编程与技术创新，具备扎实的前端开发基础和良好的算法设计能力。
+                我是一名来自<span className="font-semibold text-gray-900">南通理工学院</span>的计算机科学与技术专业hello，专业排名前10%。热爱编程与技术创新，具备扎实的前端开发基础和良好的算法设计能力。
               </p>
               <p className="text-lg text-gray-600 leading-relaxed">
                 在校期间积极参与项目实践，获得<span className="font-semibold text-blue-600">江苏省传智杯技能大赛二等奖</span>。熟练掌握多种编程语言和开发工具，对Web开发充满热情，追求代码质量与用户体验的完美结合。
