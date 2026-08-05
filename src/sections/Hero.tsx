@@ -21,7 +21,7 @@ export function Hero() {
             <div className="relative">
               <div className="w-48 h-48 sm:w-64 sm:h-64 rounded-full overflow-hidden border-4 border-blue-100 shadow-2xl">
                 <img
-                  src="/avatar.jpg"
+                  src="./avatar.jpg"
                   alt="赵敬芝"
                   className="w-full h-full object-cover"
                 />
