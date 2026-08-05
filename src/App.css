@@ -1,0 +1,18 @@
+/* App-specific styles */
+
+/* Ensure full-width sections */
+section {
+  width: 100%;
+}
+
+/* Image optimization */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Selection color */
+::selection {
+  background-color: rgba(59, 130, 246, 0.2);
+  color: inherit;
+}
